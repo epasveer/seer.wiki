@@ -65,14 +65,14 @@ hellovalgrind
 
 When you run it, it will crash with the 'out-of-bounds' error.
 ```
-erniep@gracie:~/Development/Peak/src/seer/tests/hellovalgrind$ ./hellovalgrind 
+$ ./hellovalgrind 
 buf[0][0]: 32691440
 free(): invalid pointer
 Aborted (core dumped)
 ```
 Running it with valgrind shows more details.
 ```
-erniep@gracie:~/Development/Peak/src/seer/tests/hellovalgrind$ valgrind ./hellovalgrind 
+$ valgrind ./hellovalgrind 
 ==12313== Memcheck, a memory error detector
 ==12313== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
 ==12313== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
