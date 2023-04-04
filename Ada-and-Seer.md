@@ -13,7 +13,7 @@ Seer has support for these extra command in it's gui.  Here's an image of Seer d
 ![image](https://user-images.githubusercontent.com/44415985/229664392-7a4cef7d-1838-438c-86cc-ada83071ff8c.png)
 
 ### Ada Exceptions
-The Ada Exception browser is located in the top-right part of Seer's gui, which is basically all the program's debug information.
+The Ada Exception browser is located in the top-left part of Seer's gui, which is basically all the program's debug information.
 
 ![image](https://user-images.githubusercontent.com/44415985/229665079-a861c042-956e-45b1-8843-ae81d1481526.png)
 
