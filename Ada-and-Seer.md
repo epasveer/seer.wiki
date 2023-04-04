@@ -27,4 +27,6 @@ The catchpoint will then appear in the Catchpoints tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/229665671-336445d0-7098-45c7-ba47-190cd98d672e.png)
 
+### Feedback.
+Send me email or create a task for errors/suggestions/etc.
 
