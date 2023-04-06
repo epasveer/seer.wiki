@@ -27,6 +27,26 @@ The catchpoint will then appear in the Catchpoints tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/229665671-336445d0-7098-45c7-ba47-190cd98d672e.png)
 
+### Ada Tasks
+The Ada Task browser is located in the bottom-right part of Seer's gui, which is basically all the program's thread and inferior information.
+
+There are 8 columns.
+
+* Active flag
+* Id
+* Task Id
+* Thread Id
+* Parent Id
+* Priority
+* State
+* Name
+
+
+
+
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
+
+### Ada Exceptions
+The Ada Exception browser is located in the top-left part of Seer's gui, which is basically all the program's debug information.
 
