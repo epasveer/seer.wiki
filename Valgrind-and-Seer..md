@@ -129,7 +129,7 @@ $ seergdb --connect '| vgdb' --sym hellovalgrind
 ```
 Or the *connect* method with the Seer Debug dialog. The important part is the ```| vdbg```
 
-![image](https://user-images.githubusercontent.com/44415985/197081474-01cfc1d9-fd4c-49d9-a875-67161238501a.png)
+![image](https://user-images.githubusercontent.com/44415985/230242364-a50a6de0-eb58-44f5-9430-859003417b1c.png)
 
 ### Connected
 Once vdbg and Seer are connected, vdbg actually stops you just before ```main()```.  
