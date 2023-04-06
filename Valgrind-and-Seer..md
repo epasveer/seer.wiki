@@ -125,7 +125,7 @@ $ valgrind -q --vgdb-error=0 ./hellovalgrind
 ```
 In another terminal, start Seer using the ```--connect``` method from the command line.
 ```
-$ seergdb --connect '| vgdb' -s hellovalgrind
+$ seergdb --connect '| vgdb' --sym hellovalgrind
 ```
 Or the *connect* method with the Seer Debug dialog. The important part is the ```| vdbg```
 
