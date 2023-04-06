@@ -30,19 +30,24 @@ The catchpoint will then appear in the Catchpoints tab.
 ### Ada Tasks
 The Ada Task browser is located in the bottom-right part of Seer's gui, which is basically all the program's thread and inferior information.
 
+![image](https://user-images.githubusercontent.com/44415985/230243935-2397bbf9-7332-41f3-99ad-bb5cda3f89c7.png)
+
 There are 8 columns.
 
-* Active flag
-* Id
-* Task Id
-* Thread Id
-* Parent Id
-* Priority
-* State
-* Name
+* Active flag (This field exists only for the current thread. It has the value ‘*’.)
+* Id (The identifier that GDB uses to refer to the Ada task.)
+* Task Id (The identifier that the target uses to refer to the Ada task.)
+* Thread Id (The global thread identifier of the thread corresponding to the Ada task.)
+* Parent Id (This field exists only when the task was created by another task. In this case, it provides the ID of the parent task.)
+* Priority (The base priority of the task.)
+* State (The current state of the task.)
+* Name (The name of the task.)
 
+For a detailed description of the possible states, see [Ada Task States](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Ada-Tasks.html#Ada-Tasks).
 
+Double-clicking on a Ada task will make the thread for that task the current thread. Other parts of Seer will focus on that thread. This is shown in the Stack Info browser and Code manager.
 
+![image](https://user-images.githubusercontent.com/44415985/230244481-ebca50d3-67f6-4daa-b9ea-096365f492bb.png)
 
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
