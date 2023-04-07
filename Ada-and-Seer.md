@@ -49,9 +49,23 @@ Double-clicking on a Ada task will make the thread for that task the current thr
 
 ![image](https://user-images.githubusercontent.com/44415985/230244481-ebca50d3-67f6-4daa-b9ea-096365f492bb.png)
 
+
+### Ada Catchpoints
+The Ada Catchpoint browser is located in the bottom-middle part of Seer's gui, which is basically all the breakpoints and logging information.
+
+![image](https://user-images.githubusercontent.com/44415985/230664556-371d412a-5ec3-4007-b216-a482303741c0.png)
+
+A catchpoint is a method for gdb to stop the program's execution when a certain event occurs. In the case of Ada, there are catchpoints for:
+
+* Ada asserts
+* Ada exceptions
+* Ada handlers
+
+Click on the 'Add a new catchpoint' button in the Catchpoints tab. It will bring up this dialog.
+
+![image](https://user-images.githubusercontent.com/44415985/230664372-ee67beb7-bae4-4076-b5a0-e8e0d1fa061d.png)
+
+You can select a Ada catchpoint and enter some other details (catchpoint name, disabled, etc). As well, you can later enable/disable them, or delete them with the other buttons.
+
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
-
-### Ada Exceptions
-The Ada Exception browser is located in the top-left part of Seer's gui, which is basically all the program's debug information.
-
