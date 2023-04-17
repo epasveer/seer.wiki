@@ -8,7 +8,7 @@ Ada is an interesting language. So much so, the gdb debugger has extra commands 
 <br>
 [Ada Catchpoints](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Ada-Exception-GDB_002fMI-Catchpoint-Commands.html#Ada-Exception-GDB_002fMI-Catchpoint-Commands)
 
-Seer has support for these extra command in it's gui.  Here's an image of Seer debugging a simple Ada program that uses Ada tasks.
+Seer has support for these extra command in its gui.  Here's an image of Seer debugging a simple Ada program that uses Ada tasks.
 
 ![image](https://user-images.githubusercontent.com/44415985/229664392-7a4cef7d-1838-438c-86cc-ada83071ff8c.png)
 
