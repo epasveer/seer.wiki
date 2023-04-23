@@ -85,6 +85,27 @@ The second is using Seer's debug dialog. Click on the RR tab and enter the host:
 
 After connecting, you can now debug. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
 
+![image](https://user-images.githubusercontent.com/44415985/233854238-c5b16c82-076a-4e1a-a922-1e1e79e10d80.png)
+
+Create the breakpoint via Seer's gdb entry field, or by clicking on *New Breakpoint* button in the breakpoint tab.
+
+![image](https://user-images.githubusercontent.com/44415985/233854407-8aaf8f13-cbe4-472b-872d-5dd3e80f43ac.png)
+
+Click on *Continue* or **F8** to continue running the program. It will stop in "main()".
+
+From this point on, you are debugging as usual. You can set more breakpoints, example variables and memory, step through the program. The big difference is you are now able to use RR's big feature, debugging forward or backwards.
+
+Seer show's the debugging direction prominently on Seer's main toolbar.
+
+![image](https://user-images.githubusercontent.com/44415985/233855064-f62de5f0-f4ab-4077-a23e-c0e75d98ffc5.png)
+
+The arrow pointing right means you are debugging forwards. This affects **step**, **next**, **continue**, and **finish** commands. The arrow pointing left means you are debugging backwards.
+
+The **RR** button just means you are, in fact, using RR.
+
+One point to mention is you can show the assembly tab and you can step, forwards or backwards, one instruction at a time.
+
+Have fun with RR!
 
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
