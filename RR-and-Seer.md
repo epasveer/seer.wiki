@@ -1,8 +1,90 @@
 ### Introduction
 
+[RR](https://en.wikipedia.org/wiki/Rr_(debugging)) is a popular [time-travel](https://en.wikipedia.org/wiki/Time_travel_debugging) debugger. While the gdb debugger itself has [its](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Process-Record-and-Replay.html#Process-Record-and-Replay) method to debug forward or backwards, RR method is slightly different. RR can record a program's execution to a *file*. This is done once. This *file* can then be played back through gdb to debug the program, forward or backwards, as many times as you want.
+
+More information on RR can be found here:
+
+https://rr-project.org/
+<br>
+https://github.com/rr-debugger/rr/wiki/Usage
+
+### Install RR
+
+Install RR using your distro's package manager. Otherwise, you will need to get RR from github and follow the build [instructions](https://github.com/rr-debugger/rr/wiki/Building-And-Installing).
+
+I'd like to mention at this point, not all Linux hardware can support running RR. RR requires some kernel features and CPU features to work. Of the 3 linux boxes I have, only 1 worked. I suspect the other 2 have CPU chips that are older technology.
+
+https://github.com/rr-debugger/rr/wiki/Will-rr-work-on-my-system
+
+The error I got was:
+```
+$ rr record hellovalgrind |& c++filt 
+[FATAL src/PerfCounters.cc:325:check_for_ioc_period_bug() errno: EINVAL] ioctl(PERF_EVENT_IOC_PERIOD) failed
+=== Start rr backtrace:
+rr(rr::dump_rr_stack()+0x28)[0x45b558]
+rr(rr::notifying_abort()+0xe)[0x45f65e]
+rr[0x44a090]
+rr(rr::PerfCounters::reset(long)+0x67d)[0x54822d]
+rr(rr::Task::resume_execution(rr::ResumeRequest, rr::WaitRequest, rr::TicksRequest, int)+0x15c)[0x48b1bc]
+rr(rr::RecordSession::task_continue(rr::RecordSession::StepState const&)+0x3fe)[0x539f8e]
+rr(rr::RecordSession::record_step()+0x2d0)[0x537270]
+rr(rr::RecordCommand::run(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, ...)+0xdc4)[0x53b284]
+rr(main+0x179)[0x446149]
+/lib64/libc.so.6(__libc_start_main+0xef)[0x7fca3ce3924d]
+rr(_start+0x2a)[0x44639a]
+=== End rr backtrace
+$ 
+```
+Even after the suggested fix of:
+```
+sysctl kernel.perf_event_paranoid=1
+```
+Anyway, more of a problem with my suspected old hardware.
+
 ### Using RR and Seer
 
-### Connected
+#### Running RR record
+
+The first thing to do is use RR to record a program's execution. My example here has an intentional SEGV error. RR will save the recording to a location the *replay* session will automatically discover. RR has flags to override this location.
+```
+$ rr record -n hellosegv one two three
+rr: Saving execution to trace directory `/home/erniep/.local/share/rr/hellosegv-5'.
+XX: 0 hellosegv
+XX: 1 one
+XX: 2 two
+XX: 3 three
+Hello, World!42
+Segmentation fault
+$ 
+```
+
+Now that the program's execution is recorded, it can now be debugged any number of times.  You'll need two terminals.  One for running the RR *replay* command. And one for running Seer.
+
+#### Starting RR replay
+
+In one terminal, run the RR replay like this. Pick a port number that is available to use.
+```
+$ rr replay -s 50505 -k
+Launch gdb with
+gdb '-l' '10000' '-ex' 'set sysroot /' '-ex' 'target extended-remote 127.0.0.1:50505' /nas/erniep/Development/seer/tests/hellosegv/hellosegv
+```
+RR will discover the previously recorded *file*. (Again, there is a flag to override the location to record and replay).
+
+The *replay* session is like a gdbserver. It is waiting for Seer (or gdb) to connect to it.
+
+#### Connecting to the *replay* session.
+
+Seer has two ways to connect to the *replay* session.  The first is from the command line:
+```
+$ seergdb --rr localhost:50505
+```
+The second is using Seer's debug dialog. Click on the RR tab and enter the host:port.
+![image](https://user-images.githubusercontent.com/44415985/233853670-18c29d3d-fd84-41f5-a6eb-8ad079e4c93c.png)
+
+### Start debugging.
+
+After connecting, you can now debug. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
+
 
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
