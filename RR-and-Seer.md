@@ -93,9 +93,9 @@ Create the breakpoint via Seer's gdb entry field, or by clicking on *New Breakpo
 
 Click on *Continue* or **F8** to continue running the program. It will stop in "main()".
 
-From this point on, you are debugging as usual. You can set more breakpoints, example variables and memory, step through the program. The big difference is you are now able to use RR's big feature, debugging forward or backwards.
+From this point on, you are debugging as usual. You can set more breakpoints, examine variables and memory, step through the program. The big difference is you are now able to use RR's big feature, debugging forward or backwards.
 
-Seer show's the debugging direction prominently on Seer's main toolbar.
+Seer show's the debugging direction prominently on Seer's main toolbar. The arrow can be clicked to toggle the debugging direction.
 
 ![image](https://user-images.githubusercontent.com/44415985/233855064-f62de5f0-f4ab-4077-a23e-c0e75d98ffc5.png)
 
