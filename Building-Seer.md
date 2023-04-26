@@ -1,5 +1,3 @@
-### Instructions
-
 
 Download the latest code using 'clone'.
 
