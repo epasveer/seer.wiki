@@ -24,6 +24,7 @@ Set Seer to use ```rust-gdb``` in Seer's config dialog -- **Settings->Configurat
 
 Make sure to save the new configuration.
 
+Happy Rust debugging!
 
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
