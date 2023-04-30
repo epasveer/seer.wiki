@@ -12,6 +12,12 @@ Setup cmake and build
 
     % make seergdb
 
+Some common cmake settings can be specified.
+
+    % cmake -DCMAKE_BUILD_TYPE=Debug ..     # Debug release -g.
+    % cmake -DCMAKE_BUILD_TYPE=Release ..   # Optimized release -O.
+    % cmake -DCMAKE_CXX_FLAGS=-Wall ..      # With all compile warnings turned on.
+
 Copy the Seer binary to your bin directory of choice. One of the below. May need
 root access.
 
@@ -32,3 +38,14 @@ package containing Seer. You need the `build-essential` package installed.
 
     % cd seer
     % dpkg-buildpackage
+
+For building on MacOS, you most likely need to provide cmake the location of your Qt5 installation.
+There's lots of info on the web. Here's one source.
+
+https://stackoverflow.com/questions/18722329/cmake-does-not-find-qt-5-1-1
+
+However, you can try one of these ways. The first manually specifies where the Qt5 is installed. The second asks **brew**.
+
+    % cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..
+    % cmake -DCMAKE_PREFIX_PATH=$(brew --prefix qt5) ..
+
