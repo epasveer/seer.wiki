@@ -9,7 +9,7 @@ Seer with Qt5 requires these components:
 * QT as old as 5.9.5 (e.g., Ubuntu 18.04 LTS) is supported but has certain limitations.
 * When building Seer from source, you will need the QT5 "devel" packages installed on your system for your distribution.
 
-If you want the latest Qt5 source, grab the v1.17 source tab file from here. Any later version is not Qt5 compatible.
+If you want the latest Qt5 source, grab the v1.17 source tab file from here. Any later version is not Qt5 compatible (but you can try if you want to :^).
 
 https://github.com/epasveer/seer/releases/tag/v1.17
 
