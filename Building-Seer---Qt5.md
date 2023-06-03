@@ -11,9 +11,13 @@ Seer with Qt5 requires these components:
 
 If you want the latest Qt5 source, grab the v1.17 source tab file from here. Any later version is not Qt5 compatible (but you can try if you want to :^).
 
-https://github.com/epasveer/seer/releases/tag/v1.17
+The v1.17 will work with Qt5. Grab it from here. This version will work with Qt5.
 
-Install it somewhere on your system.
+    https://github.com/epasveer/seer/releases/tag/v1.17
+
+Newer versions (v2.0 and later) will likely work with Qt5, but may encounter build errors. Give it a try.  I will attempt to keep Seer compiling on with Qt5 and Qt6.
+
+Install the version somewhere on your system.
 
 Setup cmake and build
 
