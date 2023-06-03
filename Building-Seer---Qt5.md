@@ -20,15 +20,15 @@ Setup cmake and build
     % cd seer/src
     % mkdir build
     % cd build
-    % cmake ..
+    % cmake -DQTVERSION=QT5 ..
 
     % make seergdb
 
 Some common cmake settings can be specified.
 
-    % cmake -DCMAKE_BUILD_TYPE=Debug ..     # Debug release -g.
-    % cmake -DCMAKE_BUILD_TYPE=Release ..   # Optimized release -O.
-    % cmake -DCMAKE_CXX_FLAGS=-Wall ..      # With all compile warnings turned on.
+    % cmake -DQTVERSION=QT5 -DCMAKE_BUILD_TYPE=Debug ..     # Debug release -g.
+    % cmake -DQTVERSION=QT5 -DCMAKE_BUILD_TYPE=Release ..   # Optimized release -O.
+    % cmake -DQTVERSION=QT5 -DCMAKE_CXX_FLAGS=-Wall ..      # With all compile warnings turned on.
 
 Copy the Seer binary to your bin directory of choice. One of the below. May need
 root access.
@@ -58,6 +58,6 @@ https://stackoverflow.com/questions/18722329/cmake-does-not-find-qt-5-1-1
 
 However, you can try one of these ways. The first manually specifies where the Qt5 is installed. The second asks **brew**.
 
-    % cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..
-    % cmake -DCMAKE_PREFIX_PATH=$(brew --prefix qt5) ..
+    % cmake -DQTVERSION=QT5 -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/ ..
+    % cmake -DQTVERSION=QT5 -DCMAKE_PREFIX_PATH=$(brew --prefix qt5) ..
 
