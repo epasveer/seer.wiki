@@ -5,6 +5,8 @@ methods for debugging a program, so Seer, naturally, does too.
     % seergdb --start myprog arg1 arg2                  # Debug myprog with its arguments. Break in main().
     % seergdb --run   myprog arg1 arg2                  # Debug myprog with its arguments. Run it immediately without breaking.
     % seergdb --attach <pid>  myprog                    # Debug myprog by attaching to the currently running pid.
+    % seergdb --attach <pid>                            # Debug by attaching to the currently running pid. "myprog" is determined
+                                                        # looking at /proc/<pid>/exe
     % seergdb --connect <host:port> myprog              # Debug myprog by connecting to the currently started gdbserver process.
     % seergdb --rr      <host:port>                     # Debug a program by connecting to a RR replay session.
     % seergdb --core <corefile> myprog                  # Debug a corefile for myprog.
