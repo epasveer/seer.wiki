@@ -81,6 +81,10 @@ $ seergdb --rr localhost:50505
 The second is using Seer's debug dialog. Click on the RR tab and enter the host:port.
 ![image](https://user-images.githubusercontent.com/44415985/233853670-18c29d3d-fd84-41f5-a6eb-8ad079e4c93c.png)
 
+Note, with either way, you may need to specify the executable for Seer to get the program's symbols.
+```
+$ seergdb --rr localhost:50505 --sym hellosegv
+```
 ### Start debugging.
 
 After connecting, you can now debug. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
