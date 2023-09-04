@@ -67,7 +67,8 @@ Seer has two ways to connect to the *replay* session.  The first is from the com
 $ seergdb --rr hellosegv.rr
 ```
 The second is using Seer's debug dialog. Click on the RR tab and enter the host:port.
-![image](https://user-images.githubusercontent.com/44415985/233853670-18c29d3d-fd84-41f5-a6eb-8ad079e4c93c.png)
+![image](https://github.com/epasveer/seer/assets/44415985/894b9224-9d3f-4f9d-ae6b-ba8bf1c72434)
+
 
 ### Start debugging.
 
