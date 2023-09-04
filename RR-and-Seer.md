@@ -101,6 +101,7 @@ Have fun with RR!
 
 Seer has a configuration dialog for some RR settings.  Look under:  ```Settings -> Configuration -> RR```
 <br>
+<br>
 ![image](https://github.com/epasveer/seer/assets/44415985/608f249a-7a84-4982-88fe-7828d0cf127f)
 
 ### Feedback.
