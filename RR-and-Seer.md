@@ -73,7 +73,7 @@ The second is using Seer's debug dialog. Click on the RR tab and enter the path 
 
 ### Start debugging.
 
-After connecting, you can now debug. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
+After clicking OK, you can now debug using RR. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
 
 ![image](https://user-images.githubusercontent.com/44415985/233854238-c5b16c82-076a-4e1a-a922-1e1e79e10d80.png)
 
@@ -96,6 +96,11 @@ The **RR** button just means you are, in fact, using RR.
 One point to mention is you can show the assembly tab and you can step, forwards or backwards, one instruction at a time.
 
 Have fun with RR!
+
+### RR Config Settings
+
+Seer has a configuration dialog for some RR settings.  Look under:  __Settings -> Configuration -> RR__
+![image](https://github.com/epasveer/seer/assets/44415985/608f249a-7a84-4982-88fe-7828d0cf127f)
 
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
