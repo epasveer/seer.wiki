@@ -45,10 +45,10 @@ Anyway, more of a problem with my suspected old hardware.
 
 #### Running RR record
 
-The first thing to do is use RR to record a program's execution. My example here has an intentional SEGV error. RR will save the recording to a location the *replay* session will automatically discover. RR has flags to override this location.
+The first thing to do is use RR to record a program's execution. My example here has an intentional SEGV error. RR will save the recording to a trace directory the *replay* session will load. Although RR has a method of automatically setting the trace directory, it's best to manually specify it. At least, Seer requires manually specifying the trace directory.
 ```
-$ rr record -n hellosegv one two three
-rr: Saving execution to trace directory `/home/erniep/.local/share/rr/hellosegv-5'.
+$ rr record -n --output-trace-dir=hellosegv.rr hellosegv one two three
+rr: Saving execution to trace directory `hellosegv.rr'.
 XX: 0 hellosegv
 XX: 1 one
 XX: 2 two
@@ -58,33 +58,17 @@ Segmentation fault
 $ 
 ```
 
-Now that the program's execution is recorded, it can now be debugged any number of times.  You'll need two terminals.  One for running the RR *replay* command. And one for running Seer.
+Now that the program's execution is recorded, it can now be debugged any number of times.
 
-#### Starting RR replay
-
-In one terminal, run the RR replay like this. Pick a port number that is available to use.
-```
-$ rr replay -s 50505 -k
-Launch gdb with
-gdb '-l' '10000' '-ex' 'set sysroot /' '-ex' 'target extended-remote 127.0.0.1:50505' /nas/erniep/Development/seer/tests/hellosegv/hellosegv
-```
-RR will discover the previously recorded *file*. (Again, there is a flag to override the location to record and replay).
-
-The *replay* session is like a gdbserver. It is waiting for Seer (or gdb) to connect to it.
-
-#### Connecting to the *replay* session.
+#### Using Seer to debug the *replay* session.
 
 Seer has two ways to connect to the *replay* session.  The first is from the command line:
 ```
-$ seergdb --rr localhost:50505
+$ seergdb --rr hellosegv.rr
 ```
 The second is using Seer's debug dialog. Click on the RR tab and enter the host:port.
 ![image](https://user-images.githubusercontent.com/44415985/233853670-18c29d3d-fd84-41f5-a6eb-8ad079e4c93c.png)
 
-Note, with either way, you may need to specify the executable for Seer to get the program's symbols.
-```
-$ seergdb --rr localhost:50505 --sym hellosegv
-```
 ### Start debugging.
 
 After connecting, you can now debug. RR will initially stop the execution of the program in the "_start" function, which is just before the "main()" function. This gives you an opportunity to set breakpoints or change other gdb settings.
