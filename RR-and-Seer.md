@@ -66,7 +66,8 @@ Seer has two ways to connect to the *replay* session.  The first is from the com
 ```
 $ seergdb --rr hellosegv.rr
 ```
-The second is using Seer's debug dialog. Click on the RR tab and enter the host:port.
+The second is using Seer's debug dialog. Click on the RR tab and enter the path to the trace-directory previously entered during the 'rr record'.
+
 ![image](https://github.com/epasveer/seer/assets/44415985/894b9224-9d3f-4f9d-ae6b-ba8bf1c72434)
 
 
