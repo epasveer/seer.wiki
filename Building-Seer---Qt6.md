@@ -72,3 +72,10 @@ However, you can try one of these ways. The first manually specifies where the Q
     % cmake -DQTVERSION=QT6 -DCMAKE_PREFIX_PATH=/usr/local/opt/qt6/ ..
     % cmake -DQTVERSION=QT6 -DCMAKE_PREFIX_PATH=$(brew --prefix qt6) ..
 
+Note, if you get this error, you are likely using a C++ compiler that doesn't support c++17, which QT6 requires.  Check your C++ installation. 
+```
+/usr/include/qt6/QtCore/qfile.h:13:10: fatal error: filesystem: No such file or directory
+ #include <filesystem>
+          ^~~~~~~~~~~~
+compilation terminated.
+```
