@@ -170,6 +170,11 @@ It will tell vdbg to report any new leaks in the **GDB ouput** tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/197084442-4c94a5bf-e531-4ac9-adcc-81642851282e.png)
 
+
+### Additional links.
+
+https://www.redhat.com/en/blog/valgrind-and-gdb-close-cooperation
+
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
 
