@@ -13,6 +13,21 @@ Seer with Qt6 requires these components:
    * Svg
 * When building Seer from source, you will need the QT6 "devel" packages installed on your system for your distribution.
 
+Ubuntu 22.04 LTS requires these packages:
+```
+sudo apt install qt6-base-dev
+sudo apt install libqt6charts*-dev
+sudo apt install libqt6svg*-dev
+```
+OpenSuse 15.5 requires these packages:
+```
+sudo zypper install qt6-base-devel
+sudo zypper install qt6-charts-devel
+sudo zypper install qt6-core-devel
+sudo zypper install qt6-gui-devel
+sudo zypper install qt6-svg-devel
+```
+
 Grab the latest Seer code from GitHub.
 ```
 % git clone https://github.com/epasveer/seer
