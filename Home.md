@@ -1,6 +1,6 @@
 # Welcome to the Seer Wiki!
 
-![seergdb_512x512](https://user-images.githubusercontent.com/44415985/229666284-8522c7bb-a397-4397-985a-f5e3528b12ff.png)
+![image](https://github.com/epasveer/seer/assets/44415985/ab65fa14-2099-4029-93f5-f3e27c30a974)
 
 A place for learning about the Seer debugger.
 
