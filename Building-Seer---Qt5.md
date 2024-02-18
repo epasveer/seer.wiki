@@ -17,6 +17,8 @@ The v1.17 will work with Qt5. Grab it from here. This version will work with Qt5
 
 Newer versions (v2.0 and later) will likely work with Qt5, but may encounter build errors. Give it a try.  I will attempt to keep Seer compiling on with Qt5 and Qt6.
 
+**NOTE** v2.3 is the last version that compiles with Qt5!!
+
 Install the version somewhere on your system.
 
 Setup cmake and build
