@@ -175,6 +175,10 @@ It will tell vdbg to report any new leaks in the **GDB ouput** tab.
 
 https://www.redhat.com/en/blog/valgrind-and-gdb-close-cooperation
 
+Jason Turner, of C++ Weekly, has a great video that shows valgrind and gdb.
+
+https://www.youtube.com/watch?v=pvOYwxsDIJI
+
 ### Feedback.
 Send me email or create a task for errors/suggestions/etc.
 
