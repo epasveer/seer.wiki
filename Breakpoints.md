@@ -24,6 +24,6 @@ The ***location*** of the breakpoint can be provided in one of 4 ways.
 
 * A filename and line number.
 * A function name. Execution stops just after function is entered.
-* A label. eg: a C/C++ label like "LOOP:".
+* A label. eg: a C/C++ label like "LOOP:". This can be used with Function for finer scoping. eg: A label withing a certain function.
 * An address. Execution stops after address is reached.
 
