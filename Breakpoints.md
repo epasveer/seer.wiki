@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 Seer supports most types of breakpoints that gdb provides.  Here is the supported list.
 
@@ -14,7 +14,7 @@ Seer does not support, yet, this type of breakpoint.
 
 * Tracepoint
 
-## Breakpoints
+### Breakpoints
 
 The is the typical type of breakpoint. It stops the execution of your program when a ***location*** is reached. This is Seer's dialog to create a breakpoint.
 
