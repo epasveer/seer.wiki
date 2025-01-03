@@ -27,3 +27,41 @@ The ***location*** of the breakpoint can be provided in one of 4 ways.
 * A label. eg: a C/C++ label like "LOOP:". This can be used with Function for finer scoping. eg: A label withing a certain function.
 * An address. Execution stops after address is reached.
 
+The ***type*** of breakpoint specify certain breakpoint attributes.
+
+* Temporary - Create a temporary breakpoint. It is deleted after the breakpoint is reached. 
+* Hardware - Create a hardware based breakpoint, which is the default. Most hardware supports this but some may not. If selected, Seer will show a message saying a hardware breakpoint can't be created. Otherwise, Seer will fall back to a software breakpoint. 
+* Pending - If the current debug information loaded from the executable doesn't know about the ***location***, then still allow the breakpoint.
+* Disabled - Create the breakpoint and mark it as disabled. Can be enabled via the Breakpoints tab.
+* Condition if - Add a simple condition to the breakpoint. eg: break if ```loop == 10```.
+* Ignore Count - Stop execution after the breakpoint has been reached N times.
+* Thread Id - The breakpoint applies to a specific thread id.
+
+Resource on types: https://ftp.gnu.org/old-gnu/Manuals/gdb/html_node/gdb_33.html
+
+There are 3 ways to create a breakpoint.
+
+* Double LMB click on a line of code will create a "quick" breakpoint.
+
+![image](https://github.com/user-attachments/assets/0d6a89e5-2b53-43b6-b3a8-d9be8aed1d78)
+
+* RMB click on a line of code will bring up the breakpoint dialog.
+
+![image](https://github.com/user-attachments/assets/4696c2cc-92de-4e4f-b373-10466dbc9cef)
+
+* Click on "Add a New Breakpoint" in the Breakpoint tab will bring up the breakpoint dialog.
+
+![image](https://github.com/user-attachments/assets/d4f18b0b-d086-4ae5-be4a-8607b93b098e)
+
+The created breakpoints will appear in the Breakpoints tab. They can be further modified by the controls on the right.
+
+![image](https://github.com/user-attachments/assets/e2ac283a-6107-4442-8f8f-e5923d76022c)
+
+They can also be saved to a file for later use by another debug session, and reloaded from the saved file.
+
+![image](https://github.com/user-attachments/assets/7a04c449-f541-4a70-82a4-84342524a1fd)
+
+Finally, if you LMB click on the breakpoint icon in the source editor, you can bring up the breakpoints details.
+
+![image](https://github.com/user-attachments/assets/0cd58f0e-4ab1-4998-a6b3-f74e16b71b32)
+
