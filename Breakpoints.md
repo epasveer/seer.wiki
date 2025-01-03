@@ -65,3 +65,29 @@ Finally, if you LMB click on the breakpoint icon in the source editor, you can b
 
 ![image](https://github.com/user-attachments/assets/0cd58f0e-4ab1-4998-a6b3-f74e16b71b32)
 
+### Watchpoints
+
+A Watchpoint monitors if a variable is accessed. If so, the execution is stopped at the line of code, including the machine language code if the Assembly tab is shown.
+
+There are these types of variable access methods.
+
+* Read - If the variable is read from.
+* Write - If the variable is written to.
+* Read/Write - If the variable is read or written to.
+
+
+A message is printed to the Message tab if a Watchpoint is triggered.
+
+### Printpoints
+
+A Printpoint is a type of breakpoint that merely prints a message when a ***location*** is reached. The message is printed and the executable resumes.
+
+### Catchpoints
+
+A Catchpoint is a type of breakpoint that stop's the execution if a certain even is encounter.
+
+### Tracepoints
+
+I have no clear idea what Tracepoints are. I'm looking for a good reference for them. Are they actually used?
+
+
