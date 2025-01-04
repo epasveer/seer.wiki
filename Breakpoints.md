@@ -89,3 +89,46 @@ A Catchpoint is a type of breakpoint that stop's the execution if a certain even
 ### Tracepoints
 <a name="Tracepoints"></a>
 I have no clear idea what Tracepoints are. I'm looking for a good reference for them. Are they actually used by anyone?
+
+## Breakpoint Modifiers
+
+Once a breakpoint is created, you can further modify its behavior. This includes
+
+1. Enable a previously disabled breakpoint.
+2. Disable a previously enabled breakpoint.
+3. Add a condition to a breakpoint. eg: "if x > 0"
+4. Add an ignore count. eg: don't stop until the breakpoint has been hit N times.
+5. Add a list of gdb commands to run if the breakpoint is hit.
+
+![image](https://github.com/user-attachments/assets/2cd1a91c-f01b-4579-b73b-ba3dd12b8780)
+
+### Enable ("1")
+
+This enables a breakpoint. By default, breakpoints start as enabled. If the breakpoint is reached, the execution stops if the breakpoint is enabled.
+
+### Disable ("2")
+
+This disables a breakpoint. If the breakpoint is reached, it is ignored.
+
+### Add a Condition ("3")
+
+Simply, this is adding an "if statement" to the breakpoint. In this example, a condition of "i > 5" will stop execution for the breakpoint only when the value of "i" is greater than 5. 
+
+![image](https://github.com/user-attachments/assets/77b3042c-dbae-488f-82d4-df68c004a605)
+
+### Add an Ignore Count ("4")
+
+Another way to skip breakpoints. An ignore count of greater than 0 will skip the first N occurrences. After that, when the breakpoint is reached, execution stops.
+
+![image](https://github.com/user-attachments/assets/8c2b9a8c-dadd-46cf-8450-3639f8d9f795)
+
+### Add Commands ("5")
+
+This adds a list of gdb commands to run when the breakpoint is triggered.
+
+![image](https://github.com/user-attachments/assets/29feabe5-d878-47b5-a74b-633de90ff0b1)
+
+Check the Gdb tab for the "printf" messages after you run the program.
+
+![image](https://github.com/user-attachments/assets/9628510a-dff1-4356-9fea-25897a0f8c73)
+
