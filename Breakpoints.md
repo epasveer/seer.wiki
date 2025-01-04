@@ -92,7 +92,9 @@ I have no clear idea what Tracepoints are. I'm looking for a good reference for 
 
 ## Breakpoint Modifiers
 
-Once a breakpoint is created, you can further modify its behavior. This includes
+Once a breakpoint is created, you can further modify its behavior. This applies to most types of breapoints (breakpoint, watchpoint, etc.).
+
+Modifiers includes:
 
 1. Enable a previously disabled breakpoint.
 2. Disable a previously enabled breakpoint.
@@ -128,7 +130,7 @@ This adds a list of gdb commands to run when the breakpoint is triggered.
 
 ![image](https://github.com/user-attachments/assets/29feabe5-d878-47b5-a74b-633de90ff0b1)
 
-Check the Gdb tab for the "printf" messages after you run the program.
+Check the GDB tab for the "printf" messages after you run the program.
 
 ![image](https://github.com/user-attachments/assets/9628510a-dff1-4356-9fea-25897a0f8c73)
 
