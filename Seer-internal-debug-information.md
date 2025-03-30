@@ -29,7 +29,7 @@ $ seergdb -xxx -s helloworld one two three
 ```
 ### Seer and gdb communication.
 
-Seer uses a very important object called ```GdbMonitor```. This sends commands to gdb in behalf of Seer and gets the results. This communication can be printed to the terminal via setting an environment variable. Warning, the amount of text can be overwhelming.
+Seer uses a very important object called ```GdbMonitor```. This sends commands to gdb in behalf of Seer and gets the results. The receiving  communication can be printed to the terminal via setting an environment variable. Warning, the amount of text can be overwhelming.
 ```
 $ export QT_LOGGING_RULES='*.gdbmonitor.debug=true'
 $ seergdb -s helloworld one two three
@@ -47,6 +47,27 @@ $ seergdb -s helloworld one two three
 [10:48:20][GdbMonitor::handleReadyReadStandardOutput:86][seer.gdbmonitor] "~\"<http://bugs.opensuse.org/>.\\n\""
 [10:48:20][GdbMonitor::handleReadyReadStandardOutput:86][seer.gdbmonitor] "~\"Find the GDB manual and other documentation resources online at:\\n    <\""
 ...
+```
+As well, enabling the logging below will show the commands sent to gdb. Again, the output can get verbose.
+```
+$ export QT_LOGGING_RULES='*.gdbwidget.debug=true'
+$ seergdb --project project.seer
+[11:37:04][unknown:0][seer.gdbwidget] Starting 'gdb run/start': "inmain"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-gdb-set mi-async on"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-gdb-set non-stop off"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "source /home/erniep/.config/seergdb/scripts/QString_pp.py"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-inferior-tty-set  /dev/pts/4"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "skip -fu \"std::vector<int, std::allocator<int> >::back()\""
+[11:37:04][unknown:0][seer.gdbwidget] Command= "skip -fu \"std::unique_ptr<int, std::default_delete<int> >::operator*() const\""
+[11:37:04][unknown:0][seer.gdbwidget] Command= "info skip"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "source MISkip.py"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-file-exec-and-symbols \"helloskip\""
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-file-list-exec-source-files"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "source -v /nas/erniep/Development/seer/tests/helloskip/breakpoints.seer"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-break-list"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-gdb-set disassembly-flavor att"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-gdb-set print asm-demangle on"
+[11:37:04][unknown:0][seer.gdbwidget] Command= "-gdb-set unwind-on-terminating-exception on"
 ```
 ### Seer log tabs for gdb messages and Seer messages.
 There are two tabs for showing log messages. One for messages from gdb, and one for messages from Seer. The more interesting one is the gdb log tab.
