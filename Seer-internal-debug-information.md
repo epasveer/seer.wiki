@@ -27,6 +27,46 @@ $ seergdb -xxx-debug -s helloworld one two three
 [10:38:39][SeerGdbWidget::handleGdbSourceScripts:3628][default] "source /home/erniep/.config/seergdb/scripts/QString_pp.py"
 [10:38:39][SeerGdbWidget::handleGdbSourceScripts:3632][default] Done.
 ```
+### Seer resource database.
+
+Seer uses Qt's resource database. This holds the various help pages and holds all the custom icons that Seer uses. It's handy way of including things into the Seer executable to make things easier to distrubute.
+
+The ```--xxx-resources``` flag will print the filenames in the resource database.
+```
+RESOURCES
+   ...
+   :/qt-project.org/dialogs/qprintpreviewdialog/images/view-pages-facing-24.png
+   :/qpdf
+   :/qpdf/qpdfa_metadata.xml
+   :/qpdf/sRGB2014.icc
+   :/seer
+   :/seer/resources
+   :/seer/resources/help
+   :/seer/resources/help/VariableRegisterInfoBrowser.md
+   :/seer/resources/help/DebugModes.md
+   :/seer/resources/help/RRDebugMode.md
+   :/seer/resources/help/StructVisualizer.md
+   ...
+ENDRESOURCES
+```
+### Seer gui styles.
+
+Seer uses Qt has, at a minimum, two gui styles. The ```--xxx-styles``` flag will print the available list of styles. Note, some distros include other styles. Seer will pick these up.
+```
+$ seergdb --xxx-styles
+STYLES
+   kvantum-dark
+   kvantum
+   HighContrastInverse
+   HighContrast
+   Adwaita-HighContrastInverse
+   Adwaita-HighContrast
+   Adwaita-Dark
+   Adwaita
+   Windows
+   Fusion
+ENDSTYLES
+```
 ### Seer and gdb communication.
 
 Seer uses a very important object called ```GdbMonitor```. This sends commands to gdb in behalf of Seer and gets the results. The receiving  communication can be printed to the terminal via setting an environment variable. Warning, the amount of text can be overwhelming.
