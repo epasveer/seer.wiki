@@ -10,9 +10,9 @@ This Wiki shows what's available in Seer.
 
 Seer is written in Qt and uses Qt's ```qDebug()``` function to print Seer debug information.
 
-These debug messages are enabled with the ```-xxx``` option on the command line. At a very minimum you'll see the below. But don't be surprised if you see other stray messages as I tend to leave some debug messages in my code sometimes when I'm developing features.
+These debug messages are enabled with the ```-xxx-debug``` option on the command line. At a very minimum you'll see the below. But don't be surprised if you see other stray messages as I tend to leave some debug messages in my code sometimes when I'm developing features.
 ```
-$ seergdb -xxx -s helloworld one two three
+$ seergdb -xxx-debug -s helloworld one two three
 [10:38:39][main:145][default] SETTINGS "/home/erniep/.config/seergdb/seergdb.conf"
 [10:38:39][main:343][default] EXECUTABLENAME "helloworld"
 [10:38:39][main:344][default] WORKINGDIRECTORY ""
