@@ -51,7 +51,7 @@ ENDRESOURCES
 ```
 ### Seer gui styles.
 
-Seer uses Qt has, at a minimum, two gui styles. The ```--xxx-styles``` flag will print the available list of styles. Note, some distros include other styles. Seer will pick these up.
+Seer uses Qt. Qt has, at a minimum, two gui styles. The ```--xxx-styles``` flag will print the available list of styles. Note, some distros include other styles. Seer will pick these up.
 ```
 $ seergdb --xxx-styles
 STYLES
