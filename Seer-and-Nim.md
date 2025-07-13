@@ -4,7 +4,7 @@ Nim is a statically typed compiled systems programming language. It combines suc
 
 You can learn about it at this site:  https://nim-lang.org/
 
-The gdb debugger supports debugging many languages. Seer can work happily debug Nim programs because of this.  This Wiki describes how to setup Seer to work with Nim.
+The gdb debugger supports debugging many languages. Seer can work happily debugging Nim programs because of this.  This Wiki describes how to setup Seer to work with Nim.
 
 Here's a screenshot of Seer debugging a simple Nim program.
 
