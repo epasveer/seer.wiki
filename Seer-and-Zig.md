@@ -18,7 +18,7 @@ You can learn about it at this site: https://ziglang.org/
 
 The gdb debugger supports debugging many languages. Seer can work happily debugging Zig programs because of this. This Wiki describes how to setup Seer to work with Zig.
 
-Here's a screenshot of Seer debugging a simple Nim program.
+Here's a screenshot of Seer debugging a simple Zig program.
 
 <img alt="image" src="https://github.com/user-attachments/assets/8281fe1c-173b-4684-a4fe-28f04f4cc458" />
 
