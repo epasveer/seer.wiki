@@ -20,4 +20,4 @@ The gdb debugger supports debugging many languages. Seer can work happily debugg
 
 Here's a screenshot of Seer debugging a simple Nim program.
 
-![image](https://github.com/user-attachments/assets/65637291-f865-46e4-b26e-7df2b3b2f4c3)
+<img width="1479" height="1029" alt="image" src="https://github.com/user-attachments/assets/8281fe1c-173b-4684-a4fe-28f04f4cc458" />
