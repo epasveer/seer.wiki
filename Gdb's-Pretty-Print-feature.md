@@ -216,6 +216,38 @@ And this is how it looks with the Pretty Printers. Note the single line descript
 
 ![image](https://github.com/epasveer/seer/assets/44415985/58daadb9-466e-4734-ad56-b05392578670)
 
+### C++ stdcxx pretty printer
+
+The C++ language has its own pretty printer for certain C++ std objects like std::string, std::vector, etc.
+
+I've encountered problems with it. Most likely because of development box and how I manage it. (OpenSUSE, multiple installed versions of C and C++)
+
+The problem is gdb doesn't load the pretty printer for C++ stdcxx automatically. So when I use Seer to debug code with std::string and std::vector, they appear as the full ugly templated versions -- even if I enable "pretty printing".
+
+I have 2 solutions:
+
+1. Add some code to .gdbinit. This loads the stdcxx pretty printer from a directory that has it. Not the best solution. But it works.
+```
+$ more ~/.gdbinit 
+python
+import sys
+sys.path.insert(0, '/usr/share/gcc-14/python')
+from libstdcxx.v6.printers import register_libstdcxx_printers
+register_libstdcxx_printers (None)
+end
+```
+2. Add a script similar to the above to Seer's script folder. Seer will run the script, which will load the stdcxx pretty printer. Again, not the best solution but it works.
+```
+$ more ~/.config/seergdb/scripts/stdc++v6_pp.py 
+import sys
+
+sys.path.insert(0, '/usr/share/gcc-14/python')
+from libstdcxx.v6.printers import register_libstdcxx_printers
+
+register_libstdcxx_printers (None)
+```
+I haven't found any definitive solution. Seems to be dark magic how it works.
+
 ### Summary
 
 Pretty Printers allow for a simplified view of a struct or class. There are many good cases to use them. The std:: library already has them for containers and strings.
