@@ -216,9 +216,9 @@ And this is how it looks with the Pretty Printers. Note the single line descript
 
 ![image](https://github.com/epasveer/seer/assets/44415985/58daadb9-466e-4734-ad56-b05392578670)
 
-### C++ stdcxx pretty printer
+### GCC C++ stdcxx pretty printer
 
-The C++ language has its own pretty printer for certain C++ std objects like std::string, std::vector, etc.
+The GCC compiler has its own pretty printer for certain C++ std objects like std::string, std::vector, etc.
 
 I've encountered problems with it. Most likely because of development box and how I manage it. (OpenSUSE, multiple installed versions of C and C++)
 
