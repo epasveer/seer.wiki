@@ -96,11 +96,12 @@ It's not too bad looking. But this is just a simple case.  Structs and classes c
 
 First, here's some good resources to read over and learn. I must admit, I feel this feature of gdb not documented very well. The first thing you need is a good understanding of Python. Pretty Printing is implemented with gdb's use of python.
 
-https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty-Printing.html#Pretty-Printing
-https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Introduction.html#Pretty_002dPrinter-Introduction
-https://sourceware.org/gdb/current/onlinedocs/gdb.html/Writing-a-Pretty_002dPrinter.html#Writing-a-Pretty_002dPrinter
-https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Example.html#Pretty_002dPrinter-Example
-https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Commands.html#Pretty_002dPrinter-Commands
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty-Printing.html#Pretty-Printing  
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Introduction.html#Pretty_002dPrinter-Introduction  
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Writing-a-Pretty_002dPrinter.html#Writing-a-Pretty_002dPrinter  
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Example.html#Pretty_002dPrinter-Example  
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Commands.html#Pretty_002dPrinter-Commands  
+https://www.youtube.com/watch?v=wCxEVgiXDlI  
 
 Lets start with the ```Location``` struct. Here's the Python code.
 ```
