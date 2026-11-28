@@ -1,22 +1,10 @@
 ### Introduction
 
-Zig is a general-purpose programming language and toolchain for maintaining robust, optimal and reusable software.
-
-Focus on debugging your application rather than debugging your programming language knowledge.
-
-* No hidden control flow.
-* No hidden memory allocations.
-* No preprocessor, no macros.
-
-A fresh approach to metaprogramming based on compile-time code execution and lazy evaluation.
-
-* Call any function at compile-time.
-* Manipulate types as values without runtime overhead.
-* Comptime emulates the target architecture.
+Zig is a general-purpose systems programming language and toolchain. It aims to be simple and explicit: no hidden control flow, no hidden memory allocations, and no preprocessor or macros. Instead, it uses "comptime", code that runs at compile time, for metaprogramming.
 
 You can learn about it at this site: https://ziglang.org/
 
-The gdb debugger supports debugging many languages. Seer can work happily debugging Zig programs because of this. This Wiki describes how to setup Seer to work with Zig.
+The gdb debugger supports debugging many languages. Seer can work happily debugging Zig programs because of this. This Wiki describes how to set up Seer to work with Zig.
 
 Here's a screenshot of Seer debugging a simple Zig program.
 
@@ -24,9 +12,9 @@ Here's a screenshot of Seer debugging a simple Zig program.
 
 ### Seer Setup
 
-A couple things are needed to setup Seer to properly debug Zig programs.
+A couple things are needed to set up Seer to properly debug Zig programs.
 
-Start Seer for the first time to bring up it's configuration dialog
+Start Seer for the first time to bring up its configuration dialog
 
 ```
     $ seergdb --config
@@ -36,7 +24,7 @@ First, tell Seer to use C/C++ syntax highlighting. The Zig syntax roughly looks 
 
 <img width="770" height="612" alt="image" src="https://github.com/user-attachments/assets/dc36ab2d-b6bc-4068-9896-6b3331b5d84a" />
 
-Second, add Zig source files to the list of valid source file that Seer needs to know of.
+Second, add Zig source files to the list of valid source files that Seer needs to know of.
 
 <img width="770" height="612" alt="image" src="https://github.com/user-attachments/assets/fd420b98-5f98-4b88-9c12-9409281ebabd" />
 
@@ -45,7 +33,7 @@ Make sure to save the configuration changes:
     Settings -> Save Configuration...
 ```
 
-Quit Seer and now you should be able debug something.
+Quit Seer and now you should be able to debug something.
 
 ### Seer Debugging
 

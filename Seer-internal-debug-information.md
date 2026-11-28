@@ -29,7 +29,7 @@ $ seergdb -xxx-debug -s helloworld one two three
 ```
 ### Seer resource database.
 
-Seer uses Qt's resource database. This holds the various help pages and holds all the custom icons that Seer uses. It's handy way of including things into the Seer executable to make things easier to distrubute.
+Seer uses Qt's resource database. This holds the various help pages and holds all the custom icons that Seer uses. It's a handy way of including things into the Seer executable to make things easier to distribute.
 
 The ```--xxx-resources``` flag will print the filenames in the resource database.
 ```
@@ -69,7 +69,7 @@ ENDSTYLES
 ```
 ### Seer and gdb communication.
 
-Seer uses a very important object called ```GdbMonitor```. This sends commands to gdb in behalf of Seer and gets the results. The receiving  communication can be printed to the terminal via setting an environment variable. Warning, the amount of text can be overwhelming.
+Seer uses a very important object called ```GdbMonitor```. This sends commands to gdb on behalf of Seer and gets the results. The receiving communication can be printed to the terminal via setting an environment variable. Warning, the amount of text can be overwhelming.
 ```
 $ export QT_LOGGING_RULES='*.gdbmonitor.debug=true'
 $ seergdb -s helloworld one two three
@@ -114,7 +114,7 @@ There are two tabs for showing log messages. One for messages from gdb, and one 
 
 Each log tab needs to be enabled to see the messages. There are other options like adding a timestamp or wrapping the text. At any point, the contents can be cleared, printed, or saved to a file.
 
-Don't for get you can detach the tab into a separate window (right mouse click on the tab) !
+Don't forget you can detach the tab into a separate window (right mouse click on the tab) !
 
 ![image](https://github.com/user-attachments/assets/79601ce0-804b-4b87-b980-0302101446e3)
 
@@ -150,4 +150,4 @@ And the debug output will appear in the Gdb log tab.
 
 ### Suggestions
 
-If you need more types of debugging information from Seer or gdb, let me know by submitting a Issue report.
+If you need more types of debugging information from Seer or gdb, let me know by submitting an [Issue](https://github.com/epasveer/seer/issues) report.

@@ -6,9 +6,8 @@ First, Seer is a Qt app.  So it relies on Qt Styles to set the theme.  This also
 
 ### Default Styles
 
-Qt comes with these styles built in.
+Qt comes with these styles built in on Linux.
 
-* Plastik
 * Windows
 * Fusion
 
@@ -28,7 +27,7 @@ Here's a list of Dark themes. They have "dark" in their names. These are not aff
 
 ### How to get Styles
 
-As mentioned, Qt comes with three default styles. If you want others, check your distribution.
+As mentioned, Qt comes with two default styles. If you want others, check your distribution.
 
 Here are github links for some dark Qt Styles.
 
@@ -50,7 +49,7 @@ Select the "dark" style you want to use. Seer will probably look like this.
 
 ![image](https://github.com/epasveer/seer/assets/44415985/63d0edf4-8dd3-4bcb-b072-da292a3121a5)
 
-The entire Seer app has a "dark" color scheme except for the editor area.  Seer maintains the color scheme for editors independant of the rest of the app.
+The entire Seer app has a "dark" color scheme except for the editor area.  Seer maintains the color scheme for editors independent of the rest of the app.
 
 Configure the editor area color scheme via:
 ```
@@ -87,8 +86,8 @@ For each of them, you can change these text attributes.
 ```
 * Weight                 Normal or Bold
 * Style                  Normal or Italic
-* Foreground color       Any color for the text's background
-* Background color       Any color the the text
+* Foreground color       Any color for the text
+* Background color       Any color for the text's background
 ```
 
 When selecting the color, double-click the current color to bring up a color dialog.
@@ -107,11 +106,11 @@ $ seergdb -style=kvantum --start hellosegv
 
 ### Saving the new settings
 
-Click "OK" to use the new settings.  However, they are not saved permamently.  To do that, use 
+Click "OK" to use the new settings.  However, they are not saved permanently.  To do that, use 
 ```
 Settings -> Save Configuration ...
 ```
 ![image](https://github.com/epasveer/seer/assets/44415985/43446bd9-1676-4615-bceb-1da5f1fe1dd9)
 
-This will make the changes permament.
+This will make the changes permanent.
 

@@ -1,7 +1,7 @@
 ### Introduction
 Gdb has a feature that can customize the printing of a class/struct/object. This is particularly helpful when printing template classes and containers.
 
-Consider this simple std::example. (Credits: [[1]](https://tromey.com/blog/?p=524) [[2]](https://tromey.com/blog/?p=546))
+Consider this simple std::string example. (Credits: [[1]](https://tromey.com/blog/?p=524) [[2]](https://tromey.com/blog/?p=546))
 ```
 #include <string>
 std::string str = "hello world";
@@ -94,7 +94,7 @@ It's not too bad looking. But this is just a simple case.  Structs and classes c
 
 ### Gdb's Pretty Print.
 
-First, here's some good resources to read over and learn. I must admit, I feel this feature of gdb not documented very well. The first thing you need is a good understanding of Python. Pretty Printing is implemented with gdb's use of python.
+First, here's some good resources to read over and learn. I must admit, I feel this feature of gdb is not documented very well. The first thing you need is a good understanding of Python. Pretty Printing is implemented with gdb's use of python.
 
 https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty-Printing.html#Pretty-Printing  
 https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Introduction.html#Pretty_002dPrinter-Introduction  
@@ -103,7 +103,7 @@ https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Exampl
 https://sourceware.org/gdb/current/onlinedocs/gdb.html/Pretty_002dPrinter-Commands.html#Pretty_002dPrinter-Commands  
 https://www.youtube.com/watch?v=wCxEVgiXDlI  
 
-Lets start with the ```Location``` struct. Here's the Python code.
+Let's start with the ```Location``` struct. Here's the Python code.
 ```
 $ more LocationStruct_pp.py
 import gdb
@@ -120,7 +120,7 @@ class LocationPrinter:
         ret = ""
 
         # Construct a python string with the values of the Location struct.
-        # It's good to handle any errors. Hence the try/catch.
+        # It's good to handle any errors. Hence the try/except.
         try:
             ret = "Location=(" + str(self.__val['city']) + "," + str(self.__val['state']) + "," + str(self.__val['zip']) + "," + str(self.__val['cell']) + ")"
 
@@ -152,7 +152,7 @@ When gdb wants to print a value for a variable/struct/class, it first checks wit
 
 ### Using our Pretty Printer - ```Location``` struct.
 
-So now we have a Pretty Printer for the ```Location``` class in a Python .py file.  Lets use it. Before we tell gdb to Run our program, we need to load the Python file.
+So now we have a Pretty Printer for the ```Location``` struct in a Python .py file.  Let's use it. Before we tell gdb to Run our program, we need to load the Python file.
 ```
 $ gdb -q hellopp 
 Reading symbols from hellopp...

@@ -80,7 +80,7 @@ package containing Seer. You need the `build-essential` package installed.
 For building on MacOS, you most likely need to provide cmake the location of your Qt6 installation.
 There's lots of info on the web. Here's one source.
 
-https://stackoverflow.com/questions/18722329/cmake-does-not-find-qt-5-1-1
+https://doc.qt.io/qt-6/cmake-get-started.html
 
 However, you can try one of these ways. The first manually specifies where the Qt6 is installed. The second asks **brew**.
 

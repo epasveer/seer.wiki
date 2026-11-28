@@ -2,7 +2,7 @@
 
 D (or DLang) seems to be an interesting language. Seer seems to work okay with it, at least I think so.
 
-Here's a simple "Hello, World" program.
+Here's a simple D program that benchmarks a linear and a parallel loop.
 ```
 void main()
 {
@@ -27,13 +27,13 @@ In Seer, it looks like this:
 
 You can learn about it at this site:  https://dlang.org/
 
-The gdb debugger supports debugging many languages. Seer can work happily debugging D programs because of this.  This Wiki describes how to setup Seer to work with D.
+The gdb debugger supports debugging many languages. Seer can work happily debugging D programs because of this.  This Wiki describes how to set up Seer to work with D.
 
 ### Seer Setup
 
-A couple things are needed to setup Seer to properly debug D programs.
+A couple things are needed to set up Seer to properly debug D programs.
 
-Start Seer for the first time to bring up it's configuration dialog
+Start Seer for the first time to bring up its configuration dialog
 
 ```
     $ seergdb --config
@@ -43,7 +43,7 @@ First, tell Seer to use C/C++ syntax highlighting. The D syntax roughly looks li
 
 <img width="871" height="727" alt="image" src="https://github.com/user-attachments/assets/3b1bf1aa-0166-4dd0-aa1d-353cb4506433" />
 
-Second, add D source files to the list of valid source file that Seer needs to know of.
+Second, add D source files to the list of valid source files that Seer needs to know of.
 
 <img width="871" height="727" alt="image" src="https://github.com/user-attachments/assets/3f6c4af7-2d7c-4038-87f1-ee1f73f42d89" />
 
@@ -52,7 +52,7 @@ Make sure to save the configuration changes:
     Settings -> Save Configuration...
 ```
 
-Quit Seer and now you should be able debug something.
+Quit Seer and now you should be able to debug something.
 
 ### Seer Debugging
 

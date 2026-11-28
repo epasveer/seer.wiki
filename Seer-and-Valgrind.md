@@ -1,17 +1,17 @@
 ### Introduction
 Valgrind is a great debugging tool for programmers to find (and fix) memory related errors in their code.
 
-At one time, valgrind had a ```--db-attach``` option to launch a gdb session at the first error encountered when running the target program. This is now deprecated in favor of valgrind's version of a *gdbserver* called ```vdbg```.
+At one time, valgrind had a ```--db-attach``` option to launch a gdb session at the first error encountered when running the target program. This is now deprecated in favor of valgrind's version of a *gdbserver* called ```vgdb```.
 
 Seer works well with this. This wiki describes how to do that.
 
 You will need:
 * Seer installed
-* valgrind and it's vdbg program
+* valgrind and its vgdb program
 * And your program to run valgrind on
 
 For the purpose of this wiki, the below program will be used. It has two memory errors.
-1. A 'out-of-bounds' error.
+1. An 'out-of-bounds' error.
 2. A memory leak.
 
 Here's the example code. (hellovalgrind.c)
@@ -111,7 +111,7 @@ hey
 ### Using Valgrind and Seer
 This shows how to launch Seer when valgrind detects an error.
 
-In one terminal, launch your program using valgrind's vdbg program. There are many options with vdbg, read up on them for a better understanding. The most important option is the ```--vgdb-error``` option. This tells vdbg when to initiate communication with the debugger. A value of ```0``` means to communicate right away. Any other value means to initiate after that many errors.
+In one terminal, launch your program using valgrind's vgdb program. There are many options with vgdb, read up on them for a better understanding. The most important option is the ```--vgdb-error``` option. This tells vgdb when to initiate communication with the debugger. A value of ```0``` means to communicate right away. Any other value means to initiate after that many errors.
 ```
 $ valgrind -q --vgdb-error=0 ./hellovalgrind 
 ==12596== (action at startup) vgdb me ... 
@@ -127,12 +127,12 @@ In another terminal, start Seer using the ```--connect``` method from the comman
 ```
 $ seergdb --connect '| vgdb' --sym hellovalgrind
 ```
-Or the *connect* method with the Seer Debug dialog. The important part is the ```| vdbg```
+Or the *connect* method with the Seer Debug dialog. The important part is the ```| vgdb```
 
 ![image](https://user-images.githubusercontent.com/44415985/230242364-a50a6de0-eb58-44f5-9430-859003417b1c.png)
 
 ### Connected
-Once vdbg and Seer are connected, vdbg actually stops you just before ```main()```.  
+Once vgdb and Seer are connected, vgdb actually stops you just before ```main()```.  
 
 ![image](https://user-images.githubusercontent.com/44415985/197081928-9d08e291-7d12-439a-b1e8-6f12aa369d14.png)
 
@@ -142,11 +142,11 @@ This will give you time to set breakpoints. Or you can just hit **Continue**. Th
 
 Start debugging!!!  If you **Step**, **Next**, or **Continue**, valgrind will look for new errors and will wake up Seer with a SIGTRAP.
 
-### vdbg monitor mode.
-vdbg provides the gdb debugger a monitor mode that can be interacted with. Seer supports this. The full help for the vdbg monitor is
+### vgdb monitor mode.
+vgdb provides the gdb debugger a monitor mode that can be interacted with. Seer supports this. The full help for the vgdb monitor is
 [here](https://valgrind.org/docs/manual/manual-core-adv.html#manual-core-adv.valgrind-monitor-commands).
 
-Once vdbg and Seer are connected, the vdbg monitor commands can be entered in Seer's **Manual Command** entry line.
+Once vgdb and Seer are connected, the vgdb monitor commands can be entered in Seer's **Manual Command** entry line.
 
 ![image](https://user-images.githubusercontent.com/44415985/197083124-b63a5a5f-6aa2-43b9-abd0-6c893fbee878.png)
 
@@ -154,7 +154,7 @@ And all output from the monitor is sent to the **GDB output** tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/197083311-cddeb5e3-888e-4dd9-a5db-0bb76b50c144.png)
 
-It is recommended to detach the **GDB output** tab so it is in its separate window. RMB on the tab to bring up the detach menu.
+It is recommended to detach the **GDB output** tab so it is in its separate window. Right-click on the tab to bring up the detach menu.
 
 ![image](https://user-images.githubusercontent.com/44415985/197083555-ab0c2f62-4e46-4cba-89fc-8abb8cebac64.png)
 
@@ -164,7 +164,7 @@ A common valgrind operation is to check for memory leaks. Set a breakpoint on th
 ```
 monitor leak_check
 ```
-It will tell vdbg to report any new leaks in the **GDB ouput** tab.
+It will tell vgdb to report any new leaks in the **GDB output** tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/197084357-31600de5-5bef-4fc1-a6c0-1acd14ce356b.png)
 
@@ -180,5 +180,5 @@ Jason Turner, of C++ Weekly, has a great video that shows valgrind and gdb.
 https://www.youtube.com/watch?v=pvOYwxsDIJI
 
 ### Feedback.
-Send me email or create a task for errors/suggestions/etc.
+Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.
 

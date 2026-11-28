@@ -8,7 +8,7 @@ Ada is an interesting language. So much so, the gdb debugger has extra commands 
 <br>
 [Ada Catchpoints](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Ada-Exception-GDB_002fMI-Catchpoint-Commands.html#Ada-Exception-GDB_002fMI-Catchpoint-Commands)
 
-Seer has support for these extra command in its gui.  Here's an image of Seer debugging a simple Ada program that uses Ada tasks.
+Seer has support for these extra commands in its gui.  Here's an image of Seer debugging a simple Ada program that uses Ada tasks.
 
 ![image](https://user-images.githubusercontent.com/44415985/229664392-7a4cef7d-1838-438c-86cc-ada83071ff8c.png)
 
@@ -45,7 +45,7 @@ There are 8 columns.
 
 For a detailed description of the possible states, see [Ada Task States](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Ada-Tasks.html#Ada-Tasks).
 
-Double-clicking on a Ada task will make the thread for that task the current thread. Other parts of Seer will focus on that thread. This is shown in the Stack Info browser and Code manager.
+Double-clicking on an Ada task will make the thread for that task the current thread. Other parts of Seer will focus on that thread. This is shown in the Stack Info browser and Code manager.
 
 ![image](https://user-images.githubusercontent.com/44415985/230244481-ebca50d3-67f6-4daa-b9ea-096365f492bb.png)
 
@@ -65,7 +65,7 @@ Click on the 'Add a new catchpoint' button in the Catchpoints tab. It will bring
 
 ![image](https://user-images.githubusercontent.com/44415985/230664372-ee67beb7-bae4-4076-b5a0-e8e0d1fa061d.png)
 
-You can select a Ada catchpoint and enter some other details (catchpoint name, disabled, etc). As well, you can later enable/disable them, or delete them with the other buttons.
+You can select an Ada catchpoint and enter some other details (catchpoint name, disabled, etc). As well, you can later enable/disable them, or delete them with the other buttons.
 
 ### Feedback.
-Send me email or create a task for errors/suggestions/etc.
+Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.

@@ -1,6 +1,6 @@
 ### Introduction
 
-[RR](https://en.wikipedia.org/wiki/Rr_(debugging)) is a popular [time-travel](https://en.wikipedia.org/wiki/Time_travel_debugging) debugger. While the gdb debugger itself has [its](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Process-Record-and-Replay.html#Process-Record-and-Replay) method to debug forward or backwards, RR method is slightly different. RR can record a program's execution to a *file*. This is done once. This *file* can then be played back through gdb to debug the program, forward or backwards, as many times as you want.
+[RR](https://en.wikipedia.org/wiki/Rr_(debugging)) is a popular [time-travel](https://en.wikipedia.org/wiki/Time_travel_debugging) debugger. While the gdb debugger itself has [its](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Process-Record-and-Replay.html#Process-Record-and-Replay) method to debug forward or backwards, the RR method is slightly different. RR can record a program's execution to a *file*. This is done once. This *file* can then be played back through gdb to debug the program, forward or backwards, as many times as you want.
 
 More information on RR can be found here:
 
@@ -77,7 +77,7 @@ After clicking OK, you can now debug using RR. RR will initially stop the execut
 
 ![image](https://user-images.githubusercontent.com/44415985/233854238-c5b16c82-076a-4e1a-a922-1e1e79e10d80.png)
 
-Create the breakpoint via Seer's gdb entry field, or by clicking on *New Breakpoint* button in the breakpoint tab.
+Create the breakpoint via Seer's gdb entry field, or by clicking on *Add a New Breakpoint* button in the Breakpoints tab.
 
 ![image](https://user-images.githubusercontent.com/44415985/233854407-8aaf8f13-cbe4-472b-872d-5dd3e80f43ac.png)
 
@@ -85,7 +85,7 @@ Click on *Continue* or **F8** to continue running the program. It will stop in "
 
 From this point on, you are debugging as usual. You can set more breakpoints, examine variables and memory, step through the program. The big difference is you are now able to use RR's big feature, debugging forward or backwards.
 
-Seer show's the debugging direction prominently on Seer's main toolbar. The arrow can be clicked to toggle the debugging direction.
+Seer shows the debugging direction prominently on Seer's main toolbar. The arrow can be clicked to toggle the debugging direction.
 
 ![image](https://user-images.githubusercontent.com/44415985/233855064-f62de5f0-f4ab-4077-a23e-c0e75d98ffc5.png)
 
@@ -105,5 +105,5 @@ Seer has a configuration dialog for some RR settings.  Look under:  ```Settings 
 ![image](https://github.com/epasveer/seer/assets/44415985/608f249a-7a84-4982-88fe-7828d0cf127f)
 
 ### Feedback.
-Send me email or create a task for errors/suggestions/etc.
+Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.
 

@@ -27,4 +27,4 @@ Make sure to save the new configuration.
 Happy Rust debugging!
 
 ### Feedback.
-Send me email or create a task for errors/suggestions/etc.
+Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.

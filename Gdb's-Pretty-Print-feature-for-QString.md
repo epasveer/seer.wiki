@@ -1,6 +1,6 @@
 ## Introduction
 
-There are a few resources for setting up gdb to work with Qt objects. This page is an supplement to the previous Pretty Print page, but only for Qt's QString object.
+There are a few resources for setting up gdb to work with Qt objects. This page is a supplement to the previous Pretty Print page, but only for Qt's QString object.
 
 https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature
 
@@ -8,13 +8,10 @@ I'll try to collect as many resources and put them here.  For now, this page wil
 
 ## Preparation
 
-Below is a good Pretty Print script that works for Qt5 and Qt6 QString.
+Below is a good Pretty Print script that works for Qt6 QString. Qt5's QString is laid out differently (it has no ```ptr``` member), so this script won't work for Qt5 as is.
 
 ```
 import gdb
-import itertools
-import re
-import time
 
 class QStringPrinter:
 
@@ -25,8 +22,7 @@ class QStringPrinter:
         ret = ""
 
         # The QString object may not be initialized yet. In this case 'size' is a bogus value
-        # or in case of Qt5, 'd' is an invalid pointer and the following lines might throw memory
-        # access error. Hence the try/catch.
+        # and the following lines might throw a memory access error. Hence the try/except.
         try:
             size = self.val['d']['size']
             if size == 0:
@@ -68,7 +64,7 @@ Debug the test program with Seer.
 ```
 $ seergdb -s helloqstring a b c
 ```
-When Seer comes up, set a breakpoint on 16 and hit "Continue". You should see this.
+When Seer comes up, set a breakpoint on line 16 and hit "Continue". You should see this.
 
 ![image](https://github.com/user-attachments/assets/bf863f77-c900-4b2b-a365-4537a4959cdc)
 
@@ -101,7 +97,7 @@ scripts
 seergdb.conf
 ```
 
-```seergdb.conf``` holds all the settings for Seer. The ```scripts``` directory can be created by you and Pretty Print script can be moved there.
+```seergdb.conf``` holds all the settings for Seer. The ```scripts``` directory can be created by you and Pretty Print scripts can be moved there.
 
 ```
 $ ls -1 ~/.config/seergdb/scripts/
