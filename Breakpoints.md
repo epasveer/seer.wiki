@@ -1,4 +1,4 @@
-## Introduction
+![alt](url)## Introduction
 
 Seer supports most types of breakpoints that gdb provides.  Here is the supported list.
 
@@ -120,6 +120,8 @@ $ seergdb --connect localhost:1234 myprogram
 
 #### Creating Tracepoints
 
+<img width="653" height="699" alt="image" src="https://github.com/user-attachments/assets/908be949-ed00-4ad8-89f5-298c02551747" />
+
 Add a Tracepoint from the Tracepoints tab or by right-clicking on a line in the source. The ***location*** is given the same way as a breakpoint (filename and line number, function, or label). A Tracepoint can also have:
 
 * Condition - Only record if the condition is true.
@@ -141,6 +143,8 @@ Once created, the Tracepoints tab can enable, disable, delete, and change the co
 
 #### Tracing
 
+<img width="897" height="258" alt="image" src="https://github.com/user-attachments/assets/bb921dd5-24b9-41cd-83eb-3a783bc43a82" />
+
 * ```Start``` begins tracing (gdb's ```tstart```). Snapshots from an earlier trace are discarded.
 * Continue the program. A breakpoint can be used to stop it.
 * ```Stop``` ends tracing (gdb's ```tstop```). Tracing also ends when a pass count is reached or the trace buffer is full.
@@ -148,6 +152,8 @@ Once created, the Tracepoints tab can enable, disable, delete, and change the co
 Start and Stop while the program is paused.
 
 #### Looking at Snapshots
+
+<img width="897" height="258" alt="image" src="https://github.com/user-attachments/assets/76882463-7b22-43e8-a675-590ff0de56a5" />
 
 The TracepointOutput tab shows the Tracepoint that is selected in the Tracepoints tab. The ```Show``` button goes there. Another Tracepoint can be picked from the list on the left. Its snapshots are listed next to it.
 
