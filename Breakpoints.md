@@ -146,7 +146,7 @@ Once created, the Tracepoints tab can enable, disable, delete, and change the co
 <img width="897" height="258" alt="image" src="https://github.com/user-attachments/assets/bb921dd5-24b9-41cd-83eb-3a783bc43a82" />
 
 * ```Start``` begins tracing (gdb's ```tstart```). Snapshots from an earlier trace are discarded.
-* Continue the program. A breakpoint can be used to stop it.
+* Continue the program. A breakpoint can be used to stop it. Or use Seer's Interupt menu to send a SIGINT to the program.
 * ```Stop``` ends tracing (gdb's ```tstop```). Tracing also ends when a pass count is reached or the trace buffer is full.
 
 Start and Stop while the program is paused.
