@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/epasveer/seer/main/images/seergdb-logo.svg" alt="Seer logo" width="160">
+</p>
+
 # Welcome to the Seer Wiki!
 
 ![image](https://github.com/epasveer/seer/assets/44415985/ab65fa14-2099-4029-93f5-f3e27c30a974)
