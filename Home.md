@@ -11,6 +11,7 @@ The main project page, with installation instructions and releases, is here: htt
 ### Start Here
 
 * [Starting Seer](https://github.com/epasveer/seer/wiki/Starting-Seer) - The different ways to start a debug session from the command line.
+* [GUI Overview](https://github.com/epasveer/seer/wiki/GUI-Overview) - A tour of Seer's main window, dialogs, and views.
 * [Building Seer - Qt6](https://github.com/epasveer/seer/wiki/Building-Seer---Qt6) - Build Seer from source.
 * [Breakpoints](https://github.com/epasveer/seer/wiki/Breakpoints) - Breakpoints, Watchpoints, Printpoints, Catchpoints, and Tracepoints.
 

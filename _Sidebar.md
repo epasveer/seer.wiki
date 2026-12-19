@@ -2,6 +2,7 @@
 
 **Getting Started**
 * [Starting Seer](https://github.com/epasveer/seer/wiki/Starting-Seer)
+* [GUI Overview](https://github.com/epasveer/seer/wiki/GUI-Overview)
 * [Building Seer - Qt6](https://github.com/epasveer/seer/wiki/Building-Seer---Qt6)
 * [Building Seer - Qt5](https://github.com/epasveer/seer/wiki/Building-Seer---Qt5)
 * [Light and Dark themes](https://github.com/epasveer/seer/wiki/Light-and-Dark-themes-for-Seer)
