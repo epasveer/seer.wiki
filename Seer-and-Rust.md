@@ -39,7 +39,8 @@ The script can be given with a full path or with no path. With no path, it is lo
 
 The Rust compiler embeds the script in the executable. If you change the script, recompile your program.
 
-See [Gdb's Pretty Print feature](https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature) for how to write a pretty printer.
+See [Rust's embedded Print Print feature](https://doc.rust-lang.org/reference/attributes/debugger.html)
+See [Gdb's Pretty Print feature](https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature) for a refence to writing a pretty printer.
 
 ### Allow gdb to load the script.
 
@@ -75,6 +76,7 @@ https://github.com/epasveer/seer/tree/main/tests/hellorustvisualizer
 
 
 ### Feedback.
+Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.
+
 Happy Rust debugging!
 
-Create a [task](https://github.com/epasveer/seer/issues) on the Seer project page for errors, suggestions, etc.
