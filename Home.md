@@ -1,7 +1,7 @@
 # Welcome to the Seer Wiki!
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/epasveer/seer/main/images/seergdb-logo.svg" alt="Seer logo" width="160">
+  <img src="https://raw.githubusercontent.com/epasveer/seer/main/images/seergdb-logo.svg" alt="Seer logo" width="200">
 </p>
 
 A place for learning about the Seer debugger.
