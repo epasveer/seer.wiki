@@ -24,6 +24,56 @@ Set Seer to use ```rust-gdb``` in Seer's config dialog -- **Settings->Configurat
 
 Make sure to save the new configuration.
 
+### Pretty Printers for Rust objects.
+
+Seer supports Rust's pretty printers. They make Rust objects easier to read in Seer's variable views.
+
+**Rust's own objects**, like ```String``` and ```Vec```, are handled by the pretty printers that come with Rust. Use ```rust-gdb```, as described above, and they are found automatically.
+
+**Your own objects** can have a custom pretty printer, written in Python. Name the script with this line at the top of the crate's main .rs file (eg: ```main.rs```). It needs Rust 1.71 or newer.
+
+```rust
+#![debugger_visualizer(gdb_script_file = "hellorustvisualizer.py")]
+```
+
+The script can be given with a full path or with no path. With no path, it is looked for in the same directory as the .rs file.
+
+The Rust compiler embeds the script in the executable. If you change the script, recompile your program.
+
+See [Gdb's Pretty Print feature](https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature) for how to write a pretty printer.
+
+### Allow gdb to load the script.
+
+By default, gdb declines to run a script that is embedded in an executable. The ```add-auto-load-safe-path``` gdb command is required to allow it. Give it the directory of the **executable**, which is not always the directory of the script. For example, Cargo puts the executable in ```target/debug```.
+
+Add the command to the ```pregdbcommands``` in the Seer project file for the program being debugged.
+
+```json
+"pregdbcommands": [
+    "add-auto-load-safe-path /path/to/myproject/target/debug"
+],
+```
+
+A ```.``` can be used for the directory Seer is started from.
+
+```json
+"pregdbcommands": [
+    "add-auto-load-safe-path ."
+],
+```
+
+Then start Seer with the project file.
+
+    % seergdb --project project.seer --gdb-program rust-gdb
+
+Only do this for programs you trust. It allows gdb to run Python code that comes from the executable.
+
+If your object isn't shown with its pretty printer, look for an ```auto-loading has been declined``` warning from gdb. It means the directory is missing or wrong.
+
+A complete example, with a project file, is here:
+
+https://github.com/epasveer/seer/tree/main/tests/hellorustvisualizer
+
 Happy Rust debugging!
 
 ### Feedback.
