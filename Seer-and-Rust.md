@@ -19,6 +19,7 @@ Because gdb supports Rust, so does Seer. Here's a screenshot of Seer debugging a
 There's not much to do. Other than compiling your Rust program with debug turned on (-g), it is recommended to use the ```rust-gdb``` debugger instead of the regular ```gdb``` debugger. It handles some *Rust-isms* better than ```gdb```.
 
 Set Seer to use ```rust-gdb``` in Seer's config dialog -- **Settings->Configuration**
+
 Make sure to save the new configuration.
 
 ![image](https://user-images.githubusercontent.com/44415985/235302366-ba2cd551-5853-4dcd-91e7-c02d7443f207.png)
@@ -39,8 +40,9 @@ The script can be given with a full path or with no path. With no path, it is lo
 
 The Rust compiler embeds the script in the executable. If you change the script, recompile your program.
 
-See [Rust's embedded Print Print feature](https://doc.rust-lang.org/reference/attributes/debugger.html)
-See [Gdb's Pretty Print feature](https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature) for a refence to writing a pretty printer.
+See [Rust's embedded Pretty Print feature](https://doc.rust-lang.org/reference/attributes/debugger.html)
+
+See [Gdb's Pretty Print feature](https://github.com/epasveer/seer/wiki/Gdb's-Pretty-Print-feature) for a reference to writing a pretty printer.
 
 ### Allow gdb to load the script.
 
